@@ -343,7 +343,6 @@
 /modules/webxr/**/*.py                        @godotengine/xr @godotengine/buildsystem
 /modules/webxr/**/SCsub                       @godotengine/xr @godotengine/buildsystem
 /modules/webxr/doc_classes/                   @godotengine/xr @godotengine/documentation
-/modules/arabscript/                          @awladkassammarwan-crypto
 
 ## Misc
 /modules/*.py                                 @godotengine/buildsystem

@@ -1,3 +1,4 @@
+#pragma once
 #ifndef ARABSCRIPT_LEXER_H
 #define ARABSCRIPT_LEXER_H
 

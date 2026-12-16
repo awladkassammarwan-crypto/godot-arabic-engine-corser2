@@ -8,6 +8,7 @@
 #include "ast.h"
 #include "lexer.h"
 
+#include <cstddef>
 #include <memory>
 #include <string>
 #include <vector>

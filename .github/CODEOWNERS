@@ -308,6 +308,7 @@
 /modules/mono/doc_classes/                    @godotengine/dotnet @godotengine/documentation
 /modules/mono/editor/                         @godotengine/dotnet @godotengine/editor
 /modules/mono/editor/**/SCsub                 @godotengine/dotnet @godotengine/editor @godotengine/buildsystem
+/modules/arabscript/                          @awladkassammarwan-crypto
 
 ## Text
 /modules/freetype/                            @godotengine/buildsystem

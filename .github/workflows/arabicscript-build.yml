@@ -45,8 +45,9 @@ jobs:
 
       - name: Install SCons
         run: |
-           pip install scons \
-           pip install zstandard
+          pip install \
+            scons \
+            zstandard
 
       - name: Build Godot
         run: scons platform=linuxbsd target=editor -j2

@@ -44,7 +44,9 @@ jobs:
           python-version: "3.11"
 
       - name: Install SCons
-        run: pip install scons
+        run: |
+           pip install scons \
+           pip install zstandard
 
       - name: Build Godot
         run: scons platform=linuxbsd target=editor -j2
